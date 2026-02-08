@@ -1,0 +1,136 @@
+/* ---------- GLOBAL STYLING ---------- */
+body {
+    margin: 0;
+    padding: 0;
+    background: #faf7f2;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ---------- HEADER ---------- */
+.header {
+    background: #1a1a1a;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    color: #ffcc66;
+    font-size: 40px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+/* ---------- ADD BUTTON ---------- */
+.add-btn {
+    display: block;
+    width: 200px;
+    margin: 25px auto;
+    padding: 12px;
+    text-align: center;
+    background: #ff9933;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #e68a00;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ---------- MENU GRID ---------- */
+.menu-container {
+    width: 90%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* ---------- MENU ITEM CARD ---------- */
+.menu-card {
+    background: linear-gradient(to bottom, #fff, #fefaf5);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-card h3 {
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.menu-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.price {
+    margin-top: 8px;
+    font-weight: bold;
+    font-size: 18px;
+    color: white;
+    background: linear-gradient(45deg, #ff9933, #ff6600);
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+/* ---------- ADD ITEM FORM ---------- */
+.form-box {
+    width: 400px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.form-box h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #ff9933;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    background: #e68a00;
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
